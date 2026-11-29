@@ -7,9 +7,9 @@
     co = checkout
     df = difftool
     gdf = difftool --gui
+    ls = log --pretty=format:'%C(blue)%ad  %C(yellow)%h  %C(cyan)%an  %C(auto)%s %d' --date=format:'%Y-%m-%d %H:%M'
     lg = log --graph
     lgg = log --stat --graph
-    ls = log --pretty=format:'%C(blue)%ad  %C(auto)%h  %s %d' --date=format:'%Y-%m-%d %H:%M'
     st = status
     sw = switch
     wt = worktree
@@ -32,3 +32,9 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/local/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/local/bin/gh auth git-credential

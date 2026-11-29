@@ -25,7 +25,7 @@ alias vv='vim -M'  # 使用 vim 的只读模式浏览文件
 alias aria='aria2c -c -x 16 --file-allocation=none'
 alias axel='axel -n 30'
 alias myip='curl -Ls http://seamile.cn/myip'
-alias ping='pingx -i 0.1 -c 15'
+alias ping='pingx -S -i 0.1 -c 30'
 alias sping='/sbin/ping -i 0.05'
 alias ip4="ifconfig | grep -w inet | awk '{print \$2}'| sort"
 alias ip6="ifconfig | grep -w inet6 | awk '{print \$2}'| sort"
@@ -64,6 +64,7 @@ alias gad='git add'
 alias gst='git status -sb'
 alias gdf='git difftool'
 alias ggdf='git difftool --gui'
+alias gls='git ls --max-count=10'
 alias glg='git log --stat --graph --max-count=10'
 alias gpl='git pull'
 alias gci='git commit'

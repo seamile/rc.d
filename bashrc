@@ -74,4 +74,3 @@ if ! shopt -oq posix; then
         . /opt/homebrew/etc/bash_completion
     fi
 fi
-

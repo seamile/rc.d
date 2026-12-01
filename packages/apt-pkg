@@ -20,6 +20,7 @@ libxml2-dev
 libxmlsec1-dev
 lsof
 man-db
+nasm
 net-tools
 nmap
 ncat
